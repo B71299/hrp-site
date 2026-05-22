@@ -1,0 +1,209 @@
+
+/* Base Styles */
+body {
+    background-color: #140c0c;
+    color: #460202;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: url('site.backround.png') center/cover no-repeat;
+    backdrop-filter: blur(5px);
+    text-align: center;
+    background-image: url('site.backround.png');
+}
+
+/* Page Section & Animations */
+.page-section {
+    padding: 80px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+h2 {
+    font-size: 2.5rem; 
+    color: #830000; /* Make the text white so the glow color stands out */
+    margin-bottom: 40px;
+    /* This creates the glow effect */
+    text-shadow: 0 0 10px #1b0c0c, 0 0 20px #000000, 0 0 30px #ee6868;
+}
+
+/* Projects Stack */
+/* 1. Update your container to force the 2x2 grid */
+.project-stack {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;        /* This is what forces the 2nd row */
+    gap: 30px;
+    max-width: 800px;       /* This limits the width to fit exactly 2 cards per row */
+    margin: 0 auto;         /* This centers the whole thing on your page */
+}
+
+/* The container */
+.project-stack {
+    display: flex !important;      /* !important forces it to ignore other rules */
+    flex-wrap: wrap !important;    /* Forces them to wrap onto a second line */
+    justify-content: center;       /* Centers them */
+    gap: 20px;                     /* Spacing */
+    width: 100%;                   /* Takes up full width available */
+    max-width: 800px;              /* Limits total width to force 2x2 */
+    margin: 0 auto;                /* Centers the whole block */
+}
+
+/* The individual cards */
+.project-item {
+    display: block;
+    width: 350px;                  /* Fixed width */
+    flex: 0 0 350px;               /* Tells flexbox NOT to shrink these */
+    padding: 20px;
+    background: #171717;
+    border: 1px solid #3b1e1e;
+    text-decoration: none;
+    color: rgb(155, 130, 130);
+    border-radius: 8px;
+    text-align: center;
+    box-sizing: border-box;        /* Ensures padding stays inside the 350px */
+}
+
+.project-item:hover {
+    transform: scale(1.05);
+    background: #311d1d;
+}
+
+/* Founder Profile */
+.owner-profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.founder-image {
+    /* Change these to max-width/height so it can shrink */
+    width: 100%;
+    max-width: 150px; 
+    height: auto;     /* This keeps the circle perfect */
+    aspect-ratio: 1/1; /* This forces the shape to stay a circle */
+    
+    border-radius: 50%;
+    border: 3px solid #3b1e1e;
+    margin-bottom: 20px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.big-text {
+    font-size: 1.5rem;
+    color: #3b1616; /* White makes the glow color show up bright */
+    text-shadow: 0 0 10px #130909, 0 0 20px #3a1616, 0 0 30px #ee6868;
+}
+
+/* Contact Links */
+.contact-links a {
+    color: #632424;
+    font-weight: bold;
+    text-decoration: none;
+}
+/* Fade-In Animation */
+.page-section, .hero-content {
+    animation: fadeIn 1.5s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Star Background */
+.star-background {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    z-index: -1;
+    background: rgb(7, 1, 19) url('https://www.transparenttextures.com/patterns/stardust.png');
+    pointer-events: none;
+}
+.hero-content h1 {
+    font-size: 6rem; /* Make it big! */
+}
+
+/* Button styling */
+.hero-content button {
+    margin-top: 30px;
+    padding: 10px 20px;
+    background-color: #000000;
+    color: rgb(114, 0, 0);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.site-footer {
+    background: #000000; /* A nice dark footer background */
+    color: #852020;      /* Muted text for a clean look */
+    padding: 40px 20px;
+    text-align: center;
+    border-top: 1px solid #270e0e;
+}
+
+.footer-stats {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+    color: #750000;
+}
+
+.footer-rules {
+    font-size: 0.9rem;
+    margin-top: 20px;
+}
+
+.timeline-box {
+    background: #000000;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 600px;
+    margin: 20px auto;
+    border-left: 4px solid #660000; /* A nice highlight bar on the side */
+    text-align: left; /* Aligns the text nicely */
+}
+
+.timeline-box p {
+    margin: 10px 0;
+    font-size: 1.1rem;
+    color: #640000;
+}
+
+h1 {
+    color: #660000; 
+    text-shadow: 0 0 10px #000000, 0 0 20px #8a0505, 0 0 30px #5f0000;
+}
+
+/* This makes the box smaller and adds the 'wire' border */
+.project-item {
+    display: inline-block; /* Makes them sit side-by-side */
+    width: 350px;          /* Adjust this number to make them smaller/larger */
+    border: 2px solid #555; /* The 'wire' line color */
+    padding: 20px;         /* Space inside the box */
+    margin: 20px;          /* Space between the boxes */
+    text-align: center;
+    text-decoration: none;
+    color: white;          /* Keeps text visible */
+}
+
+/* This forces the images to be small enough to fit inside the box */
+.project-item img {
+    width: 100%;           /* Fills the box width */
+    height: 200px;         /* Fixed height for uniformity */
+    object-fit: cover;     /* Keeps image from looking squashed */
+}
